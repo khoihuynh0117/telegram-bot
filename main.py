@@ -15,7 +15,7 @@ import requests
 from ddgs import DDGS
 
 # ====== ĐIỀN 2 DÒNG NÀY (giữ nguyên dấu ngoặc kép) ======
-TOKEN = "9298916796:AAGUipWdrWPxW1GU_efvpp--ginHJLbd92w"
+TOKEN = "9298916796:AAFlXN8V_WDPyeUeqHf1ncocnWehRo0a00I"
 CHAT_ID = "6500543897"
 # ========================================================
 
